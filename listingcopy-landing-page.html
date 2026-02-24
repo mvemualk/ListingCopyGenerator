@@ -1,0 +1,1265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ListingCopy — Real Estate Marketing Copy in 30 Seconds</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #f7f3ee;
+    --warm-white: #faf8f5;
+    --navy: #1a2438;
+    --navy-light: #243049;
+    --gold: #b8965a;
+    --gold-light: #d4b078;
+    --rust: #c4622d;
+    --text: #2c2c2c;
+    --muted: #7a7265;
+    --border: rgba(26,36,56,0.1);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--warm-white);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    overflow-x: hidden;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 60px;
+    background: rgba(250,248,245,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--navy);
+    letter-spacing: 0.5px;
+  }
+
+  .logo span { color: var(--gold); }
+
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+    list-style: none;
+  }
+
+  .nav-links a {
+    font-size: 13px;
+    text-decoration: none;
+    color: var(--muted);
+    letter-spacing: 0.5px;
+    transition: color 0.2s;
+  }
+
+  .nav-links a:hover { color: var(--navy); }
+
+  .nav-cta {
+    background: var(--navy);
+    color: #fff !important;
+    padding: 10px 22px;
+    border-radius: 2px;
+    font-size: 12px !important;
+    letter-spacing: 1px !important;
+    text-transform: uppercase;
+    transition: background 0.2s !important;
+  }
+
+  .nav-cta:hover { background: var(--navy-light) !important; color: #fff !important; }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 120px 60px 80px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -100px; right: -200px;
+    width: 700px; height: 700px;
+    background: radial-gradient(circle, rgba(184,150,90,0.08) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -50px; left: -100px;
+    width: 500px; height: 500px;
+    background: radial-gradient(circle, rgba(26,36,56,0.05) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .hero-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+  }
+
+  .hero-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gold);
+    border: 1px solid var(--gold-light);
+    padding: 7px 14px;
+    border-radius: 2px;
+    margin-bottom: 28px;
+    animation: fadeUp 0.7s ease both;
+  }
+
+  .hero-tag::before {
+    content: '';
+    width: 6px; height: 6px;
+    background: var(--gold);
+    border-radius: 50%;
+    animation: pulse 2s infinite;
+  }
+
+  h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(42px, 5vw, 68px);
+    font-weight: 700;
+    line-height: 1.05;
+    color: var(--navy);
+    margin-bottom: 24px;
+    animation: fadeUp 0.7s ease 0.1s both;
+  }
+
+  h1 em {
+    font-style: italic;
+    color: var(--gold);
+  }
+
+  .hero-sub {
+    font-size: 17px;
+    line-height: 1.75;
+    color: var(--muted);
+    margin-bottom: 40px;
+    animation: fadeUp 0.7s ease 0.2s both;
+    max-width: 440px;
+  }
+
+  .hero-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    animation: fadeUp 0.7s ease 0.3s both;
+    flex-wrap: wrap;
+  }
+
+  .btn-primary {
+    background: var(--navy);
+    color: #fff;
+    padding: 16px 36px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 2px;
+    transition: background 0.25s, transform 0.2s;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+  }
+
+  .btn-primary:hover { background: var(--navy-light); transform: translateY(-1px); }
+
+  .btn-ghost {
+    font-size: 13px;
+    color: var(--muted);
+    text-decoration: none;
+    letter-spacing: 0.5px;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 2px;
+    transition: color 0.2s;
+  }
+
+  .btn-ghost:hover { color: var(--navy); }
+
+  /* HERO CARD (mock output preview) */
+  .hero-visual {
+    animation: fadeLeft 0.9s ease 0.2s both;
+  }
+
+  .mock-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 30px 80px rgba(26,36,56,0.12), 0 4px 20px rgba(26,36,56,0.06);
+  }
+
+  .mock-header {
+    background: var(--navy);
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .mock-title {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: rgba(255,255,255,0.6);
+    text-transform: uppercase;
+  }
+
+  .mock-badge {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    background: var(--gold);
+    color: #fff;
+    padding: 3px 10px;
+    border-radius: 20px;
+    letter-spacing: 0.5px;
+  }
+
+  .mock-tabs {
+    display: flex;
+    border-bottom: 1px solid var(--border);
+    background: var(--cream);
+  }
+
+  .mock-tab {
+    padding: 10px 16px;
+    font-size: 11px;
+    color: var(--muted);
+    letter-spacing: 0.5px;
+    border-right: 1px solid var(--border);
+    cursor: pointer;
+  }
+
+  .mock-tab.active {
+    background: #fff;
+    color: var(--navy);
+    font-weight: 500;
+    position: relative;
+  }
+
+  .mock-tab.active::after {
+    content: '';
+    position: absolute;
+    bottom: -1px; left: 0; right: 0;
+    height: 2px;
+    background: var(--gold);
+  }
+
+  .mock-body { padding: 20px; }
+
+  .mock-property {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 16px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+    flex-wrap: wrap;
+  }
+
+  .mock-pill {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    background: var(--cream);
+    color: var(--muted);
+    padding: 4px 10px;
+    border-radius: 20px;
+    border: 1px solid var(--border);
+  }
+
+  .mock-text {
+    font-size: 13px;
+    line-height: 1.7;
+    color: var(--text);
+  }
+
+  .mock-text strong {
+    display: block;
+    font-size: 11px;
+    font-family: 'DM Mono', monospace;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 6px;
+    font-weight: 500;
+  }
+
+  .mock-timer {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 14px;
+    padding-top: 14px;
+    border-top: 1px solid var(--border);
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    color: var(--muted);
+  }
+
+  .timer-dot { width: 8px; height: 8px; background: #2ecc71; border-radius: 50%; }
+
+  /* ── STATS BAR ── */
+  .stats-bar {
+    background: var(--navy);
+    padding: 32px 60px;
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    flex-wrap: wrap;
+  }
+
+  .stat {
+    text-align: center;
+  }
+
+  .stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--gold);
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+
+  .stat-label {
+    font-size: 12px;
+    color: rgba(255,255,255,0.5);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-family: 'DM Mono', monospace;
+  }
+
+  /* ── PROBLEM SECTION ── */
+  .section {
+    padding: 100px 60px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .section-eyebrow {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 16px;
+  }
+
+  h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 4vw, 50px);
+    font-weight: 700;
+    color: var(--navy);
+    line-height: 1.15;
+    margin-bottom: 20px;
+  }
+
+  h2 em { font-style: italic; color: var(--gold); }
+
+  .section-sub {
+    font-size: 16px;
+    color: var(--muted);
+    line-height: 1.75;
+    max-width: 560px;
+    margin-bottom: 60px;
+  }
+
+  /* PROBLEM CARDS */
+  .problem-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .problem-card {
+    background: var(--cream);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 28px;
+  }
+
+  .problem-icon {
+    font-size: 28px;
+    margin-bottom: 14px;
+  }
+
+  .problem-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    color: var(--navy);
+    margin-bottom: 10px;
+    font-weight: 600;
+  }
+
+  .problem-card p {
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.7;
+  }
+
+  /* ── HOW IT WORKS ── */
+  .how-section {
+    background: var(--navy);
+    padding: 100px 60px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .how-section::before {
+    content: '';
+    position: absolute;
+    top: -200px; right: -200px;
+    width: 600px; height: 600px;
+    background: radial-gradient(circle, rgba(184,150,90,0.1) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .how-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .how-section .section-eyebrow { color: var(--gold-light); }
+  .how-section h2 { color: #fff; }
+  .how-section .section-sub { color: rgba(255,255,255,0.5); }
+
+  .steps-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    position: relative;
+  }
+
+  .steps-grid::before {
+    content: '';
+    position: absolute;
+    top: 28px;
+    left: 12%;
+    right: 12%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  }
+
+  .step {
+    text-align: center;
+    padding: 0 20px;
+    position: relative;
+  }
+
+  .step-num {
+    width: 56px; height: 56px;
+    background: var(--gold);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: #fff;
+    margin: 0 auto 24px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .step h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 10px;
+  }
+
+  .step p {
+    font-size: 13px;
+    color: rgba(255,255,255,0.45);
+    line-height: 1.7;
+  }
+
+  /* ── OUTPUTS SECTION ── */
+  .outputs-section {
+    padding: 100px 60px;
+  }
+
+  .outputs-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .outputs-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 50px;
+  }
+
+  .output-card {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: box-shadow 0.25s, transform 0.25s;
+  }
+
+  .output-card:hover {
+    box-shadow: 0 20px 60px rgba(26,36,56,0.1);
+    transform: translateY(-3px);
+  }
+
+  .output-header {
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--border);
+    background: var(--cream);
+  }
+
+  .output-label {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--navy);
+    font-weight: 500;
+  }
+
+  .output-chip {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    padding: 3px 10px;
+    border-radius: 20px;
+  }
+
+  .chip-mls { background: rgba(26,36,56,0.08); color: var(--navy); }
+  .chip-social { background: rgba(196,98,45,0.1); color: var(--rust); }
+  .chip-email { background: rgba(184,150,90,0.1); color: var(--gold); }
+  .chip-sms { background: rgba(46,204,113,0.1); color: #1a8a3e; }
+
+  .output-body {
+    padding: 20px;
+    background: #fff;
+    font-size: 13px;
+    line-height: 1.8;
+    color: var(--text);
+    min-height: 130px;
+  }
+
+  .output-body .hashtags { color: var(--rust); }
+
+  /* ── PRICING ── */
+  .pricing-section {
+    background: var(--cream);
+    padding: 100px 60px;
+  }
+
+  .pricing-inner {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .pricing-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 50px;
+    text-align: left;
+  }
+
+  .price-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 32px 28px;
+    position: relative;
+    transition: box-shadow 0.25s;
+  }
+
+  .price-card:hover { box-shadow: 0 20px 60px rgba(26,36,56,0.1); }
+
+  .price-card.featured {
+    border-color: var(--gold);
+    background: var(--navy);
+  }
+
+  .featured-tag {
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--gold);
+    color: #fff;
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 4px 16px;
+    border-radius: 20px;
+    white-space: nowrap;
+  }
+
+  .price-tier {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 12px;
+  }
+
+  .price-amount {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    font-weight: 700;
+    color: var(--navy);
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+
+  .price-card.featured .price-amount { color: #fff; }
+
+  .price-period {
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 24px;
+  }
+
+  .price-card.featured .price-period { color: rgba(255,255,255,0.4); }
+
+  .price-features {
+    list-style: none;
+    margin-bottom: 28px;
+  }
+
+  .price-features li {
+    font-size: 13px;
+    color: var(--muted);
+    padding: 7px 0;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    gap: 8px;
+    line-height: 1.4;
+  }
+
+  .price-card.featured .price-features li { color: rgba(255,255,255,0.6); border-color: rgba(255,255,255,0.08); }
+
+  .price-features li::before { content: '✓'; color: var(--gold); flex-shrink: 0; }
+
+  .price-btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 13px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: all 0.2s;
+    cursor: pointer;
+    border: none;
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  .price-btn-outline {
+    border: 1px solid var(--border);
+    color: var(--navy);
+    background: transparent;
+  }
+
+  .price-btn-outline:hover { border-color: var(--navy); }
+
+  .price-btn-gold {
+    background: var(--gold);
+    color: #fff;
+  }
+
+  .price-btn-gold:hover { background: var(--gold-light); }
+
+  /* ── TESTIMONIALS ── */
+  .testimonials-section {
+    padding: 100px 60px;
+  }
+
+  .testimonials-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 50px;
+  }
+
+  .testimonial-card {
+    background: var(--cream);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 28px;
+  }
+
+  .stars {
+    color: var(--gold);
+    font-size: 14px;
+    margin-bottom: 14px;
+    letter-spacing: 2px;
+  }
+
+  .testimonial-text {
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+    font-style: italic;
+    line-height: 1.75;
+    color: var(--navy);
+    margin-bottom: 20px;
+  }
+
+  .testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .author-avatar {
+    width: 40px; height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #fff;
+    flex-shrink: 0;
+  }
+
+  .av-1 { background: var(--navy); }
+  .av-2 { background: var(--rust); }
+  .av-3 { background: var(--gold); }
+
+  .author-name {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--navy);
+  }
+
+  .author-role {
+    font-size: 12px;
+    color: var(--muted);
+    font-family: 'DM Mono', monospace;
+  }
+
+  /* ── FAQ ── */
+  .faq-section {
+    background: var(--navy);
+    padding: 100px 60px;
+  }
+
+  .faq-inner {
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  .faq-section .section-eyebrow { color: var(--gold-light); }
+  .faq-section h2 { color: #fff; margin-bottom: 50px; }
+
+  .faq-item {
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    padding: 20px 0;
+  }
+
+  .faq-q {
+    font-size: 15px;
+    font-weight: 500;
+    color: #fff;
+    margin-bottom: 10px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .faq-q::after { content: '+'; color: var(--gold); font-size: 20px; flex-shrink: 0; }
+
+  .faq-a {
+    font-size: 14px;
+    color: rgba(255,255,255,0.45);
+    line-height: 1.8;
+  }
+
+  /* ── FINAL CTA ── */
+  .final-cta {
+    padding: 120px 60px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .final-cta::before {
+    content: '';
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%,-50%);
+    width: 800px; height: 800px;
+    background: radial-gradient(circle, rgba(184,150,90,0.06) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .final-cta h2 {
+    font-size: clamp(36px, 5vw, 64px);
+    max-width: 700px;
+    margin: 0 auto 20px;
+  }
+
+  .final-cta p {
+    font-size: 16px;
+    color: var(--muted);
+    max-width: 480px;
+    margin: 0 auto 40px;
+    line-height: 1.75;
+  }
+
+  .guarantee {
+    margin-top: 24px;
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    color: var(--muted);
+    letter-spacing: 1px;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--navy);
+    padding: 40px 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  footer .logo { color: rgba(255,255,255,0.7); }
+  footer .logo span { color: var(--gold); }
+
+  .footer-links {
+    display: flex;
+    gap: 24px;
+    list-style: none;
+  }
+
+  .footer-links a {
+    font-size: 12px;
+    color: rgba(255,255,255,0.35);
+    text-decoration: none;
+    font-family: 'DM Mono', monospace;
+    letter-spacing: 0.5px;
+    transition: color 0.2s;
+  }
+
+  .footer-links a:hover { color: rgba(255,255,255,0.7); }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes fadeLeft {
+    from { opacity: 0; transform: translateX(30px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+
+  @keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.4; }
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    nav { padding: 16px 24px; }
+    .nav-links { display: none; }
+    .hero { padding: 100px 24px 60px; }
+    .hero-inner { grid-template-columns: 1fr; gap: 40px; }
+    .stats-bar { padding: 32px 24px; gap: 32px; }
+    .section { padding: 60px 24px; }
+    .problem-grid { grid-template-columns: 1fr; }
+    .how-section { padding: 60px 24px; }
+    .steps-grid { grid-template-columns: repeat(2, 1fr); }
+    .steps-grid::before { display: none; }
+    .outputs-section { padding: 60px 24px; }
+    .outputs-grid { grid-template-columns: 1fr; }
+    .pricing-section { padding: 60px 24px; }
+    .pricing-cards { grid-template-columns: 1fr; max-width: 360px; margin-left: auto; margin-right: auto; }
+    .testimonials-section { padding: 60px 24px; }
+    .testimonials-grid { grid-template-columns: 1fr; }
+    .faq-section { padding: 60px 24px; }
+    .final-cta { padding: 80px 24px; }
+    footer { padding: 32px 24px; flex-direction: column; text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">Listing<span>Copy</span></div>
+  <ul class="nav-links">
+    <li><a href="#how">How It Works</a></li>
+    <li><a href="#outputs">Outputs</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#pricing" class="nav-cta">Get Access</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="hero-tag">For Real Estate Agents</div>
+      <h1>Your Listing<br>Copy,<br><em>Written in<br>30 Seconds.</em></h1>
+      <p class="hero-sub">Stop spending an hour per listing. Paste your property details — get a polished MLS description, Instagram caption, buyer email, and SMS blast. Instantly.</p>
+      <div class="hero-actions">
+        <a href="#pricing" class="btn-primary">Start for $47</a>
+        <a href="#outputs" class="btn-ghost">See sample outputs ↓</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="mock-card">
+        <div class="mock-header">
+          <div class="mock-title">ListingCopy Output</div>
+          <div class="mock-badge">✓ Generated</div>
+        </div>
+        <div class="mock-tabs">
+          <div class="mock-tab active">MLS Listing</div>
+          <div class="mock-tab">Instagram</div>
+          <div class="mock-tab">Email</div>
+          <div class="mock-tab">SMS</div>
+        </div>
+        <div class="mock-body">
+          <div class="mock-property">
+            <span class="mock-pill">4 bed · 3 bath</span>
+            <span class="mock-pill">2,340 sqft</span>
+            <span class="mock-pill">Austin, TX</span>
+            <span class="mock-pill">$689,000</span>
+          </div>
+          <div class="mock-text">
+            <strong>MLS Description</strong>
+            Tucked at the end of a quiet cul-de-sac in the heart of Tarrytown, this beautifully updated craftsman delivers the space, light, and flow that active families demand. A vaulted great room opens seamlessly to a chef's kitchen with quartz counters and a 6-burner gas range, while the primary suite offers a spa bath and private terrace overlooking a mature oak canopy...
+          </div>
+          <div class="mock-timer">
+            <div class="timer-dot"></div>
+            Generated in 28 seconds · 4 pieces of content ready
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+  <div class="stat">
+    <div class="stat-num">28s</div>
+    <div class="stat-label">Avg. generation time</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">4</div>
+    <div class="stat-label">Content pieces per listing</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">60min</div>
+    <div class="stat-label">Saved per listing</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">97%</div>
+    <div class="stat-label">Use without editing</div>
+  </div>
+</div>
+
+<!-- PROBLEM SECTION -->
+<div class="section">
+  <div class="section-eyebrow">The Problem</div>
+  <h2>Writing copy is stealing<br>time from <em>closing deals.</em></h2>
+  <p class="section-sub">Every hour you spend at a keyboard is an hour you're not meeting clients, walking properties, or negotiating offers. Your time is worth more.</p>
+  <div class="problem-grid">
+    <div class="problem-card">
+      <div class="problem-icon">⏱</div>
+      <h3>60 Minutes Per Listing</h3>
+      <p>The average agent spends nearly an hour writing, rewriting, and formatting copy for each new listing. Multiply that across 20 listings a year and you've lost two full work weeks.</p>
+    </div>
+    <div class="problem-card">
+      <div class="problem-icon">🔄</div>
+      <h3>Four Formats, Four Times the Work</h3>
+      <p>MLS, Instagram, email, text message — each platform needs a different voice, length, and format. Writing all four from scratch is a part-time job you didn't sign up for.</p>
+    </div>
+    <div class="problem-card">
+      <div class="problem-icon">📉</div>
+      <h3>Generic Copy Costs You Showings</h3>
+      <p>Bland, templated descriptions don't sell homes. Buyers scroll past unmemorable listings. Distinctive, evocative copy gets your properties noticed and your phone ringing.</p>
+    </div>
+  </div>
+</div>
+
+<!-- HOW IT WORKS -->
+<section class="how-section" id="how">
+  <div class="how-inner">
+    <div class="section-eyebrow">How It Works</div>
+    <h2>Four steps.<br><em>Thirty seconds.</em></h2>
+    <p class="section-sub" style="margin-bottom: 60px;">No learning curve. No prompting expertise needed. Just fill in your property details and let ListingCopy do the writing.</p>
+    <div class="steps-grid">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h3>Enter Property Details</h3>
+        <p>Bedrooms, bathrooms, sq footage, location, standout features, and asking price. Takes about 60 seconds.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h3>Hit Generate</h3>
+        <p>Our AI engine — powered by Claude — writes expert copy tuned for real estate in under 30 seconds.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h3>Review 4 Outputs</h3>
+        <p>MLS listing, Instagram caption, buyer email, and SMS blast — all ready in one screen.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <h3>Copy & Post</h3>
+        <p>One click to copy each piece. Paste directly into your MLS, social, or email client. Done.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OUTPUTS SECTION -->
+<section class="outputs-section" id="outputs">
+  <div class="outputs-inner">
+    <div class="section-eyebrow">Sample Outputs</div>
+    <h2>Everything you need,<br><em>generated at once.</em></h2>
+    <p class="section-sub">One property input. Four distinct pieces of expert marketing copy. Each one tuned for its platform and audience.</p>
+    <div class="outputs-grid">
+      <div class="output-card">
+        <div class="output-header">
+          <div class="output-label">MLS Listing Description</div>
+          <div class="output-chip chip-mls">150–250 words</div>
+        </div>
+        <div class="output-body">
+          Tucked at the end of a quiet cul-de-sac in Austin's Tarrytown neighborhood, this beautifully updated craftsman delivers the space, light, and flow that active families demand. A vaulted great room opens seamlessly to a chef's kitchen with quartz counters and a 6-burner gas range, while the primary suite offers a spa bath and a private terrace overlooking a mature oak canopy. Three additional bedrooms and a dedicated home office provide the flexibility modern life requires. Step outside to a screened lanai and a professionally landscaped yard perfect for entertaining. Zoned to highly-rated Casis Elementary. Schedule your private tour before it's gone.
+        </div>
+      </div>
+      <div class="output-card">
+        <div class="output-header">
+          <div class="output-label">Instagram Caption</div>
+          <div class="output-chip chip-social">With hashtags</div>
+        </div>
+        <div class="output-body">
+          That kitchen though. ☕ This Tarrytown craftsman just hit the market and it's everything — vaulted ceilings, oak canopy backyard, and a chef's kitchen that'll make you actually want to cook at home. 4 bed · 3 bath · $689K. DM me for a private showing before the weekend.<br><br>
+          <span class="hashtags">#AustinRealEstate #TarrytownAustin #AustinHomes #JustListed #ATXRealEstate #DreamHome #CraftsmanStyle</span>
+        </div>
+      </div>
+      <div class="output-card">
+        <div class="output-header">
+          <div class="output-label">Buyer Email</div>
+          <div class="output-chip chip-email">With subject line</div>
+        </div>
+        <div class="output-body">
+          <strong>Subject: A Tarrytown craftsman I think you'll love</strong>
+          Hi [First Name],<br><br>
+          I know you've been looking for something special in Central Austin — and this one just came up. A 4-bedroom craftsman in Tarrytown, right in the Casis Elementary zone, with one of the best backyard setups I've seen at this price point. Asking $689,000.<br><br>
+          Worth a walk-through this week? I can make it happen. Just reply and I'll send over times.
+        </div>
+      </div>
+      <div class="output-card">
+        <div class="output-header">
+          <div class="output-label">SMS Blast</div>
+          <div class="output-chip chip-sms">Under 160 chars</div>
+        </div>
+        <div class="output-body" style="display:flex;align-items:center;">
+          🏡 New: 4bd Craftsman in Tarrytown, Austin. $689K. Chef kitchen, oak canopy yard, Casis zone. Private showing available this week — reply YES.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing-section" id="pricing">
+  <div class="pricing-inner">
+    <div class="section-eyebrow">Pricing</div>
+    <h2>Simple, <em>transparent</em> pricing.</h2>
+    <p class="section-sub" style="margin: 0 auto 0;">No subscriptions required to start. Pay once, use immediately. Upgrade when you're ready for more.</p>
+    <div class="pricing-cards">
+      <div class="price-card">
+        <div class="price-tier">Starter</div>
+        <div class="price-amount">$47</div>
+        <div class="price-period">one-time · 50 listings</div>
+        <ul class="price-features">
+          <li>50 listing generations</li>
+          <li>All 4 content formats</li>
+          <li>Copy-to-clipboard</li>
+          <li>Email support</li>
+        </ul>
+        <a href="#" class="price-btn price-btn-outline">Get Starter</a>
+      </div>
+      <div class="price-card featured">
+        <div class="featured-tag">Most Popular</div>
+        <div class="price-tier">Pro</div>
+        <div class="price-amount" style="color:#fff;">$37</div>
+        <div class="price-period">/month · unlimited</div>
+        <ul class="price-features">
+          <li>Unlimited generations</li>
+          <li>All 4 content formats</li>
+          <li>Tone customization</li>
+          <li>Copy history saved</li>
+          <li>Priority support</li>
+        </ul>
+        <a href="#" class="price-btn price-btn-gold">Get Pro</a>
+      </div>
+      <div class="price-card">
+        <div class="price-tier">Agency</div>
+        <div class="price-amount">$97</div>
+        <div class="price-period">/month · 5 agent seats</div>
+        <ul class="price-features">
+          <li>5 agent seats</li>
+          <li>Brokerage branding</li>
+          <li>Admin dashboard</li>
+          <li>Bulk CSV upload</li>
+          <li>Dedicated support</li>
+        </ul>
+        <a href="#" class="price-btn price-btn-outline">Get Agency</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials-section">
+  <div class="testimonials-inner">
+    <div class="section-eyebrow">Early Agents Love It</div>
+    <h2>What agents are <em>saying.</em></h2>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"I listed a property on Tuesday and had all four pieces of copy live within 3 minutes of getting the keys. That's never happened before. My broker actually asked who wrote the MLS description."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar av-1">S</div>
+          <div>
+            <div class="author-name">Sarah M.</div>
+            <div class="author-role">RE/MAX · Austin, TX</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"The Instagram captions alone are worth it. I used to dread writing those. Now I just grab it from ListingCopy and my engagement is up. Simple as that."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar av-2">D</div>
+          <div>
+            <div class="author-name">David K.</div>
+            <div class="author-role">Compass · Denver, CO</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"I was skeptical about AI copy. But the outputs actually sound like I wrote them — not some robot. I tweaked maybe 10 words on my last three listings. The MLS description sold itself."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar av-3">R</div>
+          <div>
+            <div class="author-name">Rachel T.</div>
+            <div class="author-role">Keller Williams · Nashville, TN</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section" id="faq">
+  <div class="faq-inner">
+    <div class="section-eyebrow">Questions</div>
+    <h2>FAQ</h2>
+    <div class="faq-item">
+      <div class="faq-q">Do I need any technical skills to use this?</div>
+      <div class="faq-a">None at all. If you can fill out a web form, you can use ListingCopy. Enter your property details, hit Generate, and your copy is ready to copy and paste.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">What if the copy doesn't sound right for my market?</div>
+      <div class="faq-a">Pro and Agency users can customize tone — luxury, family-friendly, investment-focused, and more. You can also include any local keywords or neighborhood flavor in your property details input and the copy will reflect them.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Is this just ChatGPT with a pretty interface?</div>
+      <div class="faq-a">No. ListingCopy is powered by Claude — a different AI model — with a real estate-specific system prompt we spent weeks refining. The outputs are tuned specifically for property marketing, not general-purpose writing.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Will two agents using the same details get identical copy?</div>
+      <div class="faq-a">No. The AI generates unique copy each time. Even identical inputs produce fresh, distinct outputs — so your listings never sound like your competitors'.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Can I cancel my subscription anytime?</div>
+      <div class="faq-a">Yes, absolutely. No contracts, no cancellation fees. Cancel from your account dashboard anytime and you won't be charged again.</div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <div class="section-eyebrow">Get Started Today</div>
+  <h2>Your next listing<br>writes itself.</h2>
+  <p>Join agents who've stopped spending evenings at their keyboard. Get your first listing copy in under 60 seconds — guaranteed.</p>
+  <a href="#pricing" class="btn-primary">Start for $47 — No Subscription</a>
+  <div class="guarantee">30-day money-back guarantee · No credit card games · Cancel anytime</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="logo">Listing<span>Copy</span></div>
+  <ul class="footer-links">
+    <li><a href="#">Privacy Policy</a></li>
+    <li><a href="#">Terms of Service</a></li>
+    <li><a href="#">Support</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</footer>
+
+</body>
+</html>
